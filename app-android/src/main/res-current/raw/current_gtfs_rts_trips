@@ -26,8 +26,12 @@
 190800,0,'Ecole Preixan',1908
 190901,0,'Cave Comigne',1909
 190900,0,'Ecole Douzens',1909
+191000,0,'College Capendu',1910
+191001,0,'La Treille',1910
 191100,0,'Abreuvoir - Services En Val',1911
 191101,0,'Village Pradelles-En-Val',1911
+191200,0,'Ecole Floure',1912
+191201,0,'Ecole Fonties Aude',1912
 191300,0,'College Capendu',1913
 191301,0,'Les Ecoles',1913
 191401,0,'Badens',1914
@@ -50,6 +54,8 @@
 192200,0,'Ecole Cabrespine',1922
 192300,0,'College Simone Veil/Varsovie Cote Parking',1923
 192301,0,'Coumbelo Villegailhenc',1923
+192500,0,'College Rieux',1925
+192501,0,'Pins Gare Villeneuve Minervoise',1925
 192600,0,'College Rieux',1926
 192601,0,'Lotissement Clause Trausse Minervois/Tete Cheval Caune Minervois',1926
 192701,0,'Clos Villegly',1927
