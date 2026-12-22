@@ -1,0 +1,51 @@
+1,'1','ZA Ferraudiere - CC Rocadest','F00707',1694,3
+2,'2','ZA Pont Rouge - CC Rocadest','1E90FF',1695,3
+3,'3','Palaja - Chenier Gare','6FAD31',1697,3
+4,'4','Auriac - ZA Pont Rouge','A7AD06',1759,3
+5,'5','Pennautier - Gambetta','FFA500',1755,3
+6,'6','Maquens-Villalbe - Gambetta','ADD8E6',1730,3
+7,'7','Pôle Numerique - Ctr Hospitalier','FFC0CB',1729,3
+8,'8','Gare SNCF - CC Felines','0C3E08',1696,3
+1904,'SC1','St Martin Vieil - Ecole Alzonne','96B52E',48687,3
+1905,'SC2','St Eulalie - Villesequelande','96B52E',48688,3
+1906,'SC3','Grezes - Maquens','96B52E',48689,3
+1907,'SC4','Montclar - Pomas','5C056D',48690,3
+1908,'SC5','Rouffiac - Preixan','5C056D',48691,3
+1909,'SC6','Comigne - Blomac - Douzens','7C250B',48692,3
+1911,'SC8','Servies - Montlaur','8E3A8E',48694,3
+1913,'SC10','Puicheric - Blomac - College Capendu','7C250B',48696,3
+1914,'SC11','Badens - College Capendu','7C250B',48718,3
+1915,'SC12','Val De D''Agne - College De Trebes','8E3A8E',48719,3
+1916,'SC13','Douzens - Comigne - College Capendu','7C250B',48720,3
+1917,'SC14','Aigues Vives - St Frichoux','7C250B',48721,3
+1918,'SC15','Badens - Rustiques','7C250B',48722,3
+1919,'SC16','Villarzel - Malves - Bagnoles','61C750',48723,3
+1920,'SC17','Villedubert - Trebes','61C750',48724,3
+1921,'SC18','Lespinassiere - Caune Minervois','F36FB8',48725,3
+1922,'SC19','Castans - Cabrespine','F36FB8',48726,3
+1923,'SC20','Villegailhenc - Villemoustaussou - Simone Veil - Varsovie','1E91FF',48657,3
+1926,'SC23','Trausse Minervois - College Rieux','F36FB8',48752,3
+1927,'SC24','Villegly - College Simone Veil','F36FB8',48753,3
+1928,'SC25','Conques Sur Orbiel - College Simone Veil','8A7D7D',48754,3
+1929,'SC26','St Eulalie - College Emile Alain','96B52E',48755,3
+1930,'SC27','Laure Minervois - College Trebes','B3B305',48756,3
+1931,'SC28','Laure Minervois - College Rieux','B3B305',48757,3
+1932,'SC29','Cantine Conques','A7A3A3',48785,3
+1933,'SC30','Palaja - Cazilhac - Jules Verne - Varsovie','6FAE31',48658,3
+1934,'SC31','Limousis - Conques Sur Obiel','8A7070',48749,3
+1935,'SC32','Pepieux - College Rieux Minervois','F36FB8',48750,3
+1953,'SC50','Pennautier - Varsovie - Sabatier - Charles Cros','FFA600',48659,3
+10000,'A','Pepieux Carcassonne','F26FB7',1787,3
+20000,'B','Alzonne-Carcassonne','95B42E',1792,3
+30000,'C','Puicheric-Carcassonne','7C250B',1790,3
+40000,'D','Saissac Carcassonne','FB0707',1817,3
+50000,'E','Laure Minervois Carcassonne','B2B205',1818,3
+60000,'F','Arzens Carcassonne','AF96AC',1789,3
+70000,'G','Villarzel Carcassonne','61C650',1815,3
+80000,'H','Montclar Carcassonne','5C056D',1793,3
+90000,'I','Lagrasse Carcassonne','8D3A8D',1821,3
+100000,'J','Fontiers Cabardes Carcassonne','F0AB0B',1819,3
+110000,'K','Verzeille Carcassonne','FF8242',1816,3
+120000,'L','Conques Sur Orbiel Carcassonne','897D7D',1820,3
+130000,'M','Comigne - Marechal Juin','04F5D1',1823,3
+140125,'NAV3','Navette Agglo','FA0606',48781,3
