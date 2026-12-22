@@ -1,0 +1,102 @@
+100,0,'Jean Moulin Trebes',1
+101,0,'ZA Ferraudiere',1
+201,0,'Coumbelo Villegailhenc',2
+200,0,'Residences Lac',2
+300,0,'Chenier Gare',3
+301,0,'Palajanel',3
+401,0,'Auriac',4
+400,0,'ZA Pont Rouge',4
+501,0,'Boulodrome Pennautier',5
+500,0,'Gambetta Jean Jaures',5
+600,0,'Gambetta Jean Jaures',6
+601,0,'Maquens',6
+700,0,'Montquiers',7
+701,0,'Verdeau Pailhes',7
+800,0,'CC Felines',8
+801,0,'Gare SNCF',8
+190400,0,'Ecole Alzonne',1904
+190401,0,'Village St Martin Vieil',1904
+190501,0,'Après-Midi',1905
+190500,0,'Matin',1905
+190600,0,'Ecole Maquens',1906
+190601,0,'Grezes',1906
+190700,0,'Ecole Maternelle Pomas',1907
+190701,0,'Foyer Monclar',1907
+190801,0,'Ecole Preixan',1908
+190800,0,'Ecole Preixan',1908
+190901,0,'Cave Comigne',1909
+190900,0,'Ecole Douzens',1909
+191100,0,'Abreuvoir - Services En Val',1911
+191101,0,'Village Pradelles-En-Val',1911
+191300,0,'College Capendu',1913
+191301,0,'Les Ecoles',1913
+191401,0,'Badens',1914
+191400,0,'College Capendu',1914
+191500,0,'Gaston Bonheur Trebes',1915
+191501,0,'Mayronnes/Villar En Val',1915
+191600,0,'College Capendu',1916
+191601,0,'Lotissement Douzens',1916
+191701,0,'Ecole Aigues Vives/Ecole St Frichoux',1917
+191700,0,'Ecole St Frichoux',1917
+191801,0,'Après-Midi',1918
+191800,0,'Matin',1918
+191900,0,'Ecole Bagnoles',1919
+191901,0,'Tour Chateau Villarzel Cabardes',1919
+192000,0,'Gaston Bonheur Trebes',1920
+192001,0,'Village Villedubert',1920
+192100,0,'Ecole Caunes Minervois',1921
+192101,0,'Sarrat Lespinassiere',1921
+192201,0,'Castans',1922
+192200,0,'Ecole Cabrespine',1922
+192300,0,'College Simone Veil/Varsovie Cote Parking',1923
+192301,0,'Coumbelo Villegailhenc',1923
+192600,0,'College Rieux',1926
+192601,0,'Lotissement Clause Trausse Minervois/Tete Cheval Caune Minervois',1926
+192701,0,'Clos Villegly',1927
+192700,0,'College Simone Veil',1927
+192800,0,'College Simone Veil',1928
+192801,0,'Piscine Conques Sur Orbiel',1928
+192900,0,'College Emile Alain',1929
+192901,0,'Village Ste Eulalie',1929
+193000,0,'Gaston Bonheur Trebes',1930
+193001,0,'Ravelin Laure Minervois',1930
+193100,0,'College Rieux',1931
+193101,0,'Ravelin Laure Minervois',1931
+193200,0,'Ecole Elementaire Conques',1932
+193201,0,'Ecole Maternelle Conque',1932
+193300,0,'College Jules Verne/Varsovie Cote Parking',1933
+193301,0,'Palajanel',1933
+193400,0,'Ecole Maternelle Conque',1934
+193401,0,'Hammeau Marmorieres Limousis',1934
+193501,0,'Chateau Eaux',1935
+193500,0,'College Rieux',1935
+195301,0,'Haut Felines',1953
+195300,0,'Varsovie Cote Parking',1953
+1000001,0,'Chateau Eaux',10000
+1000000,0,'Varsovie Cote Parking',10000
+2000000,0,'Lycee Charlemagne Inter Urbain/Lycee Sabatier',20000
+2000001,0,'Village St Martin Vieil',20000
+3000001,0,'Les Ecoles',30000
+3000000,0,'Varsovie Cote Canal',30000
+4000000,0,'Lycee Charlemagne Inter Urbain',40000
+4000001,0,'Stade Saissac',40000
+5000001,0,'Ravelin Laure Minervois',50000
+5000000,0,'Varsovie Cote Parking',50000
+6000001,0,'Pas Corneille Arzens',60000
+6000000,0,'Varsovie Cote Parking',60000
+7000001,0,'Tour Chateau Villarzel Cabardes',70000
+7000000,0,'Varsovie Cote Canal',70000
+8000000,0,'College Simone Veil Parking',80000
+8000001,0,'Montclar',80000
+9000001,0,'Fajac En Val',90000
+9000000,0,'Le Dome',90000
+10000001,0,'Bosquet Fontier Cabardes',100000
+10000000,0,'Marechal Juin',100000
+11000001,0,'Lavoir Pomas/Mas Cours',110000
+11000000,0,'Varsovie Cote Parking',110000
+12000001,0,'Hammeau Marmorieres Limousis',120000
+12000000,0,'Varsovie Cote Parking',120000
+13000001,0,'Cave Comigne',130000
+13000000,0,'Varsovie Cote Canal',130000
+14012500,0,'Gambetta Jean Jaures',140125
+14012501,0,'Stade Domec',140125
