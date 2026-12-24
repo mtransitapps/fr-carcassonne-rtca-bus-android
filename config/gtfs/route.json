@@ -1,6 +1,31 @@
 {
+    "route_type_override_configs": [
+        {
+            "comment": "error in GTFS static data",
+            "original_route_id": "126",
+            "route_short_name": "SC7",
+            "original_route_type": 0,
+            "route_type": 3
+        },
+        {
+            "comment": "error in GTFS static data",
+            "original_route_id": "128",
+            "route_short_name": "SC9",
+            "original_route_type": 0,
+            "route_type": 3
+        },
+        {
+            "comment": "error in GTFS static data",
+            "original_route_id": "142",
+            "route_short_name": "SC22",
+            "original_route_type": 0,
+            "route_type": 3
+        }
+    ],
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "override_route_id_with_route_short_name": true,
+    "override_route_id_with_route_short_name_comment": "GTFS-RT feeds use route_short_name as route_id",
     "route_id_previous_char_configs": [
         {
             "char": "NAV",
@@ -17,6 +42,8 @@
         "1908": "20271221",
         "1917": "20271221"
     },
+    "trip_id_cleanup_regex_comment": "Trip ID in RT feed start with 'LMMJV VAC RENTREE 2025C'",
+    "trip_id_cleanup_regex": "^[A-Z]+\\s+[A-Z]+\\s+[A-Z]+\\s+\\d{4}[A-Z]",
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [
         {
@@ -30,5 +57,9 @@
             "replacement": "Après-Midi"
         }
     ],
+    "override_stop_id_with_stop_code": true,
+    "override_stop_id_with_stop_code_comment": "GTFS-RT feeds use stop_code as stop_id",
+    "stop_id_cleanup_regex_comment": "Stop ID in RT feed start with '0:'",
+    "stop_id_cleanup_regex": "^0:",
     "stop_name_cleaners": []
 }
